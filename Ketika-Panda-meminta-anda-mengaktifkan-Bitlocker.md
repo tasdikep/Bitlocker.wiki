@@ -1,2 +1,4 @@
-Beberapa bulan lalu laptop kantor yang didalamnya terinstall Panda AV meminta mengaktifkan Bitlocker Windows.
+Beberapa bulan lalu laptop kantor (Mybook Pro K7) yang didalamnya terinstall Panda AV meminta mengaktifkan Bitlocker Windows.
 Seingat saya waktu itu cuma diminta untuk memasukkan PIN yang akan digunakan setiap booting Windows.
+Karena memang untuk keperluan enkripsi drive maka saya setuju saja, memang agak ribet jika setiap mau booting harus memasukkan PIN, apalagi setting default keyboarnya saat booting kondisi NumLk (Numlock) nya aktif sehingga kalau pin nya pakai alfabet, mesti tekan Fn+Ins terlebih dahulu.
+Beberapa bulan berlalu dan ide modifikasi tampilan laptop biar lebih fresh bikin tangan ini gatel. Setelah seharian buat desain garskin (sticker laptop) selesai, lanjut order buat cetak, 2 hari kemudian pengiriman sampai lah di rumah dan malamnya langsung eksekusi pasang. Setelah rapi, rasanya kurang lengkap jika logo windows yang sudah diganti jadi logo Axioo tidak diganti sekalian.
