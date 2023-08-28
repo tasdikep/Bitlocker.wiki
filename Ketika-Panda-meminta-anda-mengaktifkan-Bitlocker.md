@@ -1,2 +1,2 @@
 Beberapa bulan lalu laptop kantor yang didalamnya terinstall Panda AV meminta mengaktifkan Bitlocker Windows.
-Seingat saya waktu itu cuma diminta untuk memasukkan PIN yang akan digunakan setiap booting.
+Seingat saya waktu itu cuma diminta untuk memasukkan PIN yang akan digunakan setiap booting Windows.
